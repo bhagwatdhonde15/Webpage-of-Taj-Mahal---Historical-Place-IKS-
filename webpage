@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Taj Mahal - Historical Place</title>
+
+<style>
+
+body{
+    background-image: url("https://media.gettyimages.com/id/155096944/photo/taj-mahal-sunrise.jpg?s=612x612&w=gi&k=20&c=g2V02VWmnOYsny7kVCvFDeNG33T3WRsyC_hRFH1j_RQ=");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin:0;
+    animation: fadeIn 2s ease-in;
+}
+
+/* Dark overlay for better text visibility */
+.main{
+    background: rgba(0,0,0,0.6);
+    min-height:100vh;
+    padding-bottom:30px;
+}
+
+/* Heading */
+h1{
+    text-align:center;
+    font-size:55px;
+    color:white;
+    padding-top:40px;
+    animation: slideDown 1.5s;
+}
+
+h2{
+    font-size:30px;
+    color:white;
+    margin-left:20px;
+}
+
+/* Paragraph */
+p{
+    font-size:18px;
+    line-height:1.7;
+    padding:15px;
+    color:white;
+    animation: fadeUp 2s;
+}
+
+/* List */
+ul{
+    font-size:18px;
+    margin-left:40px;
+    color:white;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    background:rgba(0,0,0,0.7);
+    color:white;
+    padding:15px;
+    margin-top:30px;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes slideDown{
+    from{transform:translateY(-100px);}
+    to{transform:translateY(0);}
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+<h1>Taj Mahal</h1>
+
+<h2>About Taj Mahal</h2>
+
+<p>
+The Taj Mahal is one of the most famous historical monuments in the world.
+It was built by the Mughal Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal.
+</p>
+<p>
+The Taj Mahal is located in Agra, India. Construction started in 1632 and was completed in 1653.
+It is made of white marble and shows beautiful Mughal architecture.
+</p>
+
+<h2>Interesting Facts</h2>
+
+<ul>
+<li>The Taj Mahal changes colour during sunrise and sunset.</li>
+<li>More than 20,000 workers built it.</li>
+<li>It took around 22 years to complete.</li>
+<li>It is one of the Seven Wonders of the World.</li>
+</ul>
+
+<footer>
+Historical Places taj mahal
+</footer>
+
+</div>
+
+</body>
+</html>
